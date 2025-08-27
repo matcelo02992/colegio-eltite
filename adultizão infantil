@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googlepis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+
+<body>
+    <div style="max-width: 90%;
+               margin: auto;
+               padding: 20px;
+               background: linear-gradient(90deg, crimson,darkred);
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               font-size: clamp(20px, 5vw, 45px); /*
+               responsivo: min 20px, max 45px     */
+               color: white;
+               font-weight: bold;
+               font-family: 'open sans', sans-serif;
+               border-radius: 15px;
+               box-shadow: 0px 4px 20px rgba(0, 0, 0,0.4);
+               letter-spacing: 2px;
+               text-align: center;
+               text-transform: uppercase;
+               margin-bottom: 40px;
+
+                ">
+        <span class="typing">adultizacão de crianças
+
+        </span>
+    </div>
+    <div style="
+    width:475px;
+    height: 500px;
+    background-color: rgb(73, 61, 61);
+    font-size: 25px;
+    font-family:Open Sans, sans-serif;
+    color: black;
+    font-weight: 10px;
+    border-radius: 7px;
+    margin-bottom: 50px;
+   
+    ">
+
+        <div style="
+        max-width: 800px;
+               width: 90%;
+               margin: 20px;
+               padding: 20px 25px;
+               background: darkslategray;
+               border-radius: 15px;
+               box-shadow: 0px 4px 15px rgba(0, 0, 0,0.2);
+               font-family: 'Open Sans', sans-serif;
+               line-height: 1.6;
+               color: #222;
+               text-align: justify;
+               font-size: 25px;
+
+       ">explicação sobre o tema</div>
+        <p>a adultizacão de crianças e um tema muito sério falado pelo influnciador felca</p>
+        <p>este tema consiste em crianças que vendem fotos do corpo em grupos de wattsapp e telegram</p>
+        <p>outras coisas também e ficar dançando e postando isso na internet</p>
+        <P></P>
+    </div>
+
+    <div style="
+               max-width: 800px;
+               width: 90%;
+               margin: 20px;
+               padding: 20px 25px;
+               background: lightblue;
+               border-radius: 15px;
+               box-shadow: 0px 4px 15px rgba(0, 0, 0,0.2);
+               font-family: 'Open Sans', sans-serif;
+               line-height: 1.6;
+               color: #222;
+               text-align: justify;
+               font-size: 20px;
+                ">
+        <h2 style="margin-top: 0;
+                   font-size: clamp(22px, 5vw, 32px);
+                   color: #333;
+                   text-align: center;
+                   ">Caso Hytalo Santos
+        </h2>
+        <p>influnciador digital hytalo santos e acusado pelo influenciador felca, hytalo santos e acusado dos seguintes
+            crimes "trafico de pessoas" e "exploracão sexual infantil" após denuncias e varios videos virais</p>
+        <P>O caso ganhou muita atencão após denuncias sobre a adultizacão de crianças e adolecentes feitas todas em um
+            video de 1 hora do infuenciador Felca</P>
+    </div>
+    <div style=" max-width: 800px;
+               width: 90%;
+               margin: 20px;
+               padding: 20px 25px;
+               background: lightblue;
+               border-radius: 15px;
+               box-shadow: 0px 4px 15px rgba(0, 0, 0,0.2);
+               font-family: 'Open Sans', sans-serif;
+               line-height: 1.6;
+               color: #222;
+               text-align: justify;
+               font-size: 20px;
+
+                ">cronologia dos fatos
+        <h3>veja logo abaixo.</h3>
+        <p>2024:</p>
+        <p class="explicação"> inicio das investigacões do ministerio publico.</p>
+        <p>maio de 2025:</p>
+        <p class="explicação"> izabelly vidal comenta publicamente e questiona o tipo desse conteudo.</p>
+        <P>quarta-feira 6 de aosto de 2025:</P>
+        <p class="explicação"> do felca, video viralizado. </p>
+        <P>sexta-feira, 8 de agosto de 2025:</P>
+        <P class="explicação"> de instagram de Hytalo Santos e desativada.</P>
+        <p>terça-feira, 12 de agosto de 2025:</p>
+        <P class="explicação"> da paraiba acata o pedido do ministerio púlico.</P>
+        <p>13 de agosto de 2025:</p>
+        <p class="explicação"> justiça da paraiba autoriza uma mandado de busca e apreencão.</p>
+        <P>quinta-feira, 14 de agosto de 2025:</P>
+        <P class="explicação"> Hytalos Santos se pronuncia pela primeira vez</P>
+        <P>sexta-feira 15 de agosto de 2025:</P>
+        <P class="explicação">Hytalo Santos e seu marido sao presos em são paulo.</P>
+    </div>
+
+    <div style="
+    font-size: 50;
+    background: white;
+    ">
+        <h1 style="text-decoration: underline orchid;">quer saber mais? veja o nosso podcast</h1>
+
+    </div>
+
+
+
+</body>
+</head>
+
+</html>
+
+<body style="background-color: black;"></body>
+
+<footer>feito pelos aunos do Colegio Elite</footer>
